@@ -2,10 +2,9 @@
 
 ## How the plugin connects
 
-The plugin contains no secrets and no executable code. Its only server entry points Claude at
-`https://app.freigent.ai/api/mcp`. You sign in to Freigent with OAuth when you connect, so no API key is stored in
-this repository or read from your machine. Every action is checked on the Freigent server against the account and
-organization you signed in to.
+The plugin contains no secrets or executable code. It connects Claude only to the Freigent server.
+You sign in to Freigent through OAuth. The plugin does not store an API key or read one from your device.
+Freigent checks each action against the permissions of the connected account and organization.
 
 ## What the plugin will not do
 
@@ -22,5 +21,5 @@ Disconnect the plugin from Freigent's settings at any time. That ends Claude's a
 
 ## Reporting a vulnerability
 
-Found a security issue in the plugin or the Freigent server? Please do not open a public issue. Email
-security@freigent.ai with details and steps to reproduce, and we will follow up.
+Report security issues privately to Freigent support. Describe what happened and how to reproduce it.
+Do not open a public issue or include passwords, access keys or customer data in your report.
