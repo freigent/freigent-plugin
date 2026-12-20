@@ -10,7 +10,7 @@
       "name": "freigent",
       "source": "./",
       "description": "Review load offers and carrier quotes, calculate counters from your own numbers, and approve individual email replies. Dispatchers can also work through pending Freigent tasks.",
-      "version": "1.0.15"
+      "version": "1.0.16"
     }
   ]
 }

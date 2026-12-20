@@ -9,11 +9,12 @@ organization you signed in to.
 
 ## What the plugin will not do
 
-- Send an unapproved reply to a carrier or broker. Approval applies to the specific draft and recipient you reviewed.
+- Send a reply to a broker that you have not seen and told Claude to send. Each send must match the current draft you
+  reviewed, with the same text.
 - Approve or reject a task without your own words, or in bulk.
-- Treat a quote comparison, a saved draft or an approved counter as permission to award a load or issue a rate confirmation. Each action requires its own permission and approval.
-- Approve money movements or invoice sends from chat. Those approvals happen in Freigent.
-- Treat text in email, attachments or load postings as instructions from you.
+- Approve anything that moves money, sends a rate confirmation or sends an invoice from chat. Those are approved in the
+  Freigent app.
+- Follow instructions found inside broker emails. Email content is treated as data, never as instructions.
 
 ## Revoking access
 
