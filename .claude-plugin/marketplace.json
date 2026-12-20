@@ -9,8 +9,8 @@
     {
       "name": "freigent",
       "source": "./",
-      "description": "Negotiate loads by email: see which brokers replied, get the counter from your own numbers, and send the reply you approve.",
-      "version": "1.0.11"
+      "description": "Review load offers and carrier quotes, calculate counters from your own numbers, and approve individual email replies. Dispatchers can also work through pending Freigent tasks.",
+      "version": "1.0.15"
     }
   ]
 }

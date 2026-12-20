@@ -1,7 +1,7 @@
 {
   "name": "freigent",
-  "version": "1.0.11",
-  "description": "Negotiate loads by email: see which brokers replied, get the counter from your own numbers, and send the reply you approve. Carriers can also work their Freigent approval queue from chat.",
+  "version": "1.0.15",
+  "description": "Review load offers and carrier quotes, calculate counters from your own numbers, and approve individual email replies. Dispatchers can also work through pending Freigent tasks.",
   "author": {
     "name": "Freigent",
     "email": "support@freigent.ai",

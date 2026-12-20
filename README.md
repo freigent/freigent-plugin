@@ -1,61 +1,51 @@
 # Freigent plugin for Claude
 
-Freigent negotiates truckload freight by email, for carriers, dispatchers and freight brokers. This plugin connects
-Claude to your Freigent account and adds three skills that teach Claude how to work load offers and your approval
-queue with you.
+Dispatchers and freight brokers can review offers, calculate counters from their own numbers and draft email replies in Claude. The plugin connects to one Freigent company at a time. Its six skills guide Claude through the tools your account provides. Installing a skill does not grant permission to use a tool.
 
-## What it does
+## Try it
 
-- **See which brokers replied.** Claude lists the load offers brokers emailed to the inbox you connected to Freigent,
-  with the lane, equipment, rate and rate per mile.
-- **Get the counter from your own numbers.** For one offer, Freigent works out your counter and walk-away number from
-  the minimum rate you set (and, for brokers, keeps your ceiling private). Paste any offer to get the same math without
-  a connected inbox. Freigent never makes up a market rate.
-- **Send the reply you approve.** Claude writes the reply, Freigent saves it as a draft and shows it to you, and only
-  after you say to send it does Freigent email it to the broker in the same thread.
-- **Work your approval queue.** Carriers who run their back office on Freigent can review what is waiting for their
-  approval and approve or reject it, one item at a time, with their own words. Anything that moves money, sends a rate
-  confirmation or sends an invoice is approved in the Freigent app, not from chat.
-- **Follow up and record bookings.** Set a reminder when a broker goes quiet, and mark a load booked when it closes.
+- **Dispatch:** “Which brokers replied this week? If two offers match, show me both senders before we pick one.”
+- **Brokerage:** “Compare these carrier quotes. Show me the gross margin, who can make pickup and what hasn't been verified.”
+- **Negotiation:** “Draft a counter for $2,050. Show me the recipient and text. Don't send it.”
+- **Workflow:** “Show the first task waiting for my approval and explain the decision. Don't change anything.”
 
-## What it sends, and where
-
-Everything goes between Claude and one server: `https://app.freigent.ai/api/mcp`, run by Freigent. The plugin
-contains no other code, scripts or hooks, and no credentials.
-
-- **Sign-in:** you sign in to your Freigent account when you connect (OAuth). Claude never sees your password. You
-  can disconnect at any time from Freigent's settings.
-- **What Claude reads:** your load offers and their email threads, your rates on file and your pending Freigent tasks,
-  only for the organization you signed in to.
-- **What gets sent by email:** a reply to a broker, from your Freigent dispatch address (or, on a personal account, the
-  mailbox you connected to Freigent), in the broker's existing thread. A reply is sent only from a draft you were shown
-  and told Claude to send, with the same text. No separate email connector is required. On a free plan Freigent adds
-  one small "Powered by Freigent" line below the reply.
-- **What changes in Freigent:** drafts you review, follow-up reminders, booked loads you record, and the tasks you
-  approve or reject. Approving or rejecting needs your own words; a phrase like "approve all" is refused.
-
-Nothing is sent and nothing is approved until you say so.
+You can paste an offer for pricing help without a connected inbox. For email conversations, connect your mailbox in Freigent. Review the recipient, terms and exact draft before authorizing a reply. A changed offer needs a new decision. Recording a booking is not an instruction to accept an offer.
 
 ## Install
 
-Install it from the Claude directory, or in Claude Code:
+In Claude Code, add the marketplace and install the plugin:
 
 ```
 /plugin marketplace add freigent/freigent-plugin
 /plugin install freigent@freigent
 ```
 
-Then sign in to Freigent when Claude asks. You need a Freigent account: https://freigent.ai
+Then sign in to your [Freigent account](https://freigent.ai) through OAuth and choose the company you want to work with. If the wrong company appears, reconnect before continuing. Never paste a password or key into chat.
 
 ## Skills
 
-- `get-started`: what Freigent can do and how to connect your inbox.
-- `negotiate-load`: reading an offer, the counter, and drafting and sending the reply.
-- `carrier-clear-my-queue`: working through tasks waiting for your approval.
+| Skill | What it helps with |
+| --- | --- |
+| `get-started` | Connect Freigent, confirm the company and choose the right workflow. |
+| `negotiate-load` | Review an offer, price a counter, revise a draft and check terms before sending. |
+| `carrier-clear-my-queue` | Review a carrier task and approve or reject one eligible item at a time. |
+| `work-through-queue` | Review pending work and recover saved drafts. A local skip is not a recorded pass. |
+| `broker-coverage` | Compare carrier bids and flag pickup conflicts or missing checks. Matching a bid to a load requires coverage tools. |
+| `load-boards` | Check setup and review requested searches where board tools and the Freigent Chrome extension are available. |
+
+The daily panel, load-board actions, coverage tools and rate confirmations are not available on every connection. A status question should never start a new search. A saved grade does not establish current driver availability.
+
+## Data and approvals
+
+The plugin connects only to `https://app.freigent.ai/api/mcp`. The package contains no executable code, hooks or credentials. You can disconnect it in Freigent's settings.
+
+- **Reads:** Depending on your permissions, Claude can retrieve offer threads, saved rates, carrier quotes, pending tasks and related load or search records for the connected company.
+- **Drafts and email:** Freigent saves drafts for review. Where delivery is enabled, an approved reply goes to the carrier or broker in the existing thread from your Freigent address or connected mailbox. Free plans may add a Freigent footer. Internal limits and customer pricing stay out of counterparty drafts.
+- **Other changes:** You can set follow-up reminders, record confirmed bookings and act on individual tasks where authorized. A queue recap does not authorize any of these. Money movements and invoice sends require approval in Freigent.
 
 ## Privacy, terms and support
 
-- Privacy policy: https://freigent.ai/privacy
-- Terms: https://freigent.ai/terms
-- Support: https://freigent.ai/contact or support@freigent.ai
-- Security reports: see [SECURITY.md](SECURITY.md)
+- [Privacy policy](https://freigent.ai/privacy)
+- [Terms](https://freigent.ai/terms)
+- [Support](https://freigent.ai/contact) or support@freigent.ai
+- [Security reports](SECURITY.md)
