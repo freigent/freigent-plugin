@@ -10,13 +10,14 @@ Read first. Use the current company, side, person and permissions. Only use adve
 ## Choose the entry point
 
 - **“How are we looking today?”** Read only. Use the current authorized summary if present. Where `open_freigent` advertises a daily brief, open it with `{}` unless they ask for chat only. Otherwise answer in chat using the relevant reads below. Report the time window, known coverage gaps, decisions and what is waiting on others separately. If a read fails or is unavailable, name what you could not check. Never turn missing data into zero.
-- **“Open Freigent” or “Work through queue.”** When offered, call `open_freigent` with `{}` once, or use the open panel. In the two development pilots this opens the brief. Point to **Work through queue** if visible. This navigates existing **Your move** rows, not all Workflow tasks. Do not list the panel again. No special start, brief, skip or resume tool. If the panel is unavailable, guide them in chat from the first relevant read, without making them choose a category.
+- **“Open Freigent” or “Work through queue.”** When offered, call `open_freigent` with `{}` once, or use the open panel. Point to **Work through queue** if visible. This navigates existing **Your move** rows, not all Workflow tasks. Do not list the panel again. No special start, brief, skip or resume tool. If the panel is unavailable, guide them in chat from the first relevant read, without making them choose a category.
 - **Narrow request.** Show just the requested group or item. For an explicit panel request use `open_freigent` with `offer_id` for one offer or `view: "tasks"` and optional `task_id` for authorized carrier tasks. These are direct arguments, not family actions. Use only returned IDs. Check the actual view opened. For a broker load, use `broker-coverage`, not an offer ID in place of a load ID.
 
 ## Pick the next decision
 
 Use the displayed order when available. Count each decision once. A draft is a status on its offer, not another task. Don't count waiting replies as work to do now.
 
+- **Dispatch brief:** When offered, read personal saved search activity once following `load-boards`. Use `board` with the `activity` action, or the individual `board_activity` tool. Flag waiting replies and exceptions without counting the same reply again in the inbox. Skip this read for a request limited to tasks or offers. Never start a search for a brief.
 - **Carrier:** use `list_load_offers` (`offers/list`); for capacity, `trucks_going_empty` (`capacity/empty_trucks`) where available. Note missing setup, then agreements before fresh offers. Flag changed replies, drafts and due reminders. An agreement is not a booking. A suggested fit is not an assignment. Use `negotiate-load` before offer work, `load-boards` for a requested search and `carrier-clear-my-queue` for approvals. Personal accounts have no Workflow queue.
 - **Broker:** follow `broker-coverage`. Surface checked document issues first, then uncovered loads by pickup date, unmatched inbox quotes and remaining document checks. When only the inbox is available, summarize quotes, not coverage. Never show carrier approvals.
 

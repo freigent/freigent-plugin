@@ -24,7 +24,7 @@ You can paste an offer for pricing help without a connected inbox. For email con
 | carrier-clear-my-queue | Review a carrier task and approve or reject one eligible item at a time. |
 | work-through-queue | Review pending work and recover saved drafts. A local skip is not a recorded pass. |
 | broker-coverage | Compare carrier bids and flag pickup conflicts or missing checks. Matching a bid to a load requires coverage tools. |
-| load-boards | Check setup and review requested searches where board tools and the Freigent Chrome extension are available. |
+| load-boards | Review saved searches and see which replies need attention. Starting a new search requires the Chrome extension and your explicit request. |
 
 The daily panel, load-board actions, coverage tools and rate confirmations are not available on every connection. A status question should never start a new search. A saved grade does not establish current driver availability.
 

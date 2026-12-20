@@ -5,7 +5,7 @@ description: Required before using Freigent load-board tools. Use for carrier bo
 
 # Load boards
 
-Only for a carrier with these actions enabled, using the person's own Chrome extension and board login. A skill is not access. Use only advertised tools and actions. If a step is panel-only, point there and stop. If unavailable, say so; never search another way. If Freigent asks for sign-in, ask them to reconnect. If the extension is disconnected or on another account, relay the explanation and stop. Never ask for credentials.
+For authorized carrier dispatchers. Reviewing saved activity does not need an open board tab. A new search needs the person's own Chrome extension and board login. A skill is not access. Use only advertised tools and actions. If a step is panel-only, point there and stop. If unavailable, say so; never search another way. If Freigent asks for sign-in, ask them to reconnect. For live board actions, if the extension is disconnected or on another account, relay the explanation and stop. Never ask for credentials.
 
 Use individual tools as listed. If only the grouped `board` tool is available, choose the corresponding `action` and put the same arguments inside `input` (an empty object for a status read without filters): `board_search_status` = `status`, `set_up_board` = `setup`, `open_board_search` = `search`, `close_board_search` = `close`, `set_board_plan` = `plan`. Setup status is still `setup` with `step: "status"`, not a search status. Don't invent actions for other tools.
 
@@ -14,7 +14,13 @@ Use individual tools as listed. If only the grouped `board` tool is available, c
 - “What boards do I have?” or “Show my profile”: look it up and stop. No setup, plan changes or search.
 - “Add this board”: look it up first. Reuse working setup or resume unfinished setup. Adding is not permission to search or replace a working map.
 - “Find loads”: only an explicit search request authorizes a search for the requested board and trucks. A brief, saved preference, open tab, suggestion or Work through queue never does. Never schedule searches or offer unattended monitoring.
-- “What came back?”: check the existing `board_search_id` with `board_search_status`. Never search to answer a status question.
+- “What came back?”: use saved activity. For one specific search use the existing `board_search_id` with `board_search_status` when available. Never start another search to answer a status question.
+
+## Review saved searches
+
+Use the advertised `board` action `activity` with `view` set to `mine` in its input, or `board_activity` on an older connection. Use one form only. Use the `team` view only for an explicit request from an authorized admin. It provides counts, not other dispatchers’ private posting details. Never call private card tools.
+
+Lead with replies waiting on the dispatcher and any exceptions. State the window: up to ten searches started in the last 24 hours. Distinguish unique postings from recorded decisions across searches. Last-hour changes are not a count of grading attempts. Name the search audience, not an assumed driver match. Explain declined reasons and note incomplete data. Missing or unverified grades are unknown. A ranked sample is not the full result set. Recheck terms, limits and availability before deciding. A report does not authorize outreach.
 
 ## Look up the person's boards
 

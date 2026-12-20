@@ -9,8 +9,8 @@
     {
       "name": "freigent",
       "source": "./",
-      "description": "Review load offers and carrier quotes, calculate counters from your own numbers, and approve individual email replies. Dispatchers can also work through pending Freigent tasks.",
-      "version": "1.0.17"
+      "description": "Freigent helps freight dispatchers and brokers compare offers, negotiate rates and work through their queue in chat. You review and approve each reply before it’s sent.",
+      "version": "1.0.18"
     }
   ]
 }
