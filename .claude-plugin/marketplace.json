@@ -10,7 +10,7 @@
       "name": "freigent",
       "source": "./",
       "description": "What if you could negotiate ten loads at once without opening a single email? Freigent is your freight agent inside Claude. Review offers, calculate counters and approve replies from one conversation. Start with 50 free negotiations.",
-      "version": "1.0.20"
+      "version": "1.0.21"
     }
   ]
 }

@@ -20,6 +20,8 @@ Read what is waiting for this person and company: offers and drafts for everyone
 
 If Freigent offers a panel and they asked to open it, open it once and do not repeat its list in the chat.
 
+If `list_load_offers` is in your tool list beside `offers`, it draws their offers as a card with replies to write, drafts to send and decisions, one step at a time. Use it once for a check-in, say which to start with and why, and add one line for anything the card does not cover, such as a Workflow task. When they come back from the card, carry on from what they did there.
+
 ## Working through it
 
 One decision at a time, each under its own skill: `negotiate-load` for offers, `carrier-clear-my-queue` for Workflow tasks, `broker-coverage` for covering a load. Read the item again before acting on it.
