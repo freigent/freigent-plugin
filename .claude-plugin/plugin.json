@@ -1,6 +1,6 @@
 {
   "name": "freigent",
-  "version": "1.0.19",
+  "version": "1.0.20",
   "description": "What if you could negotiate ten loads at once without opening a single email? Freigent is your freight agent inside Claude. Review offers, calculate counters and approve replies from one conversation. Start with 50 free negotiations.",
   "author": {
     "name": "Freigent",
@@ -11,5 +11,5 @@
   "repository": "https://github.com/freigent/freigent-plugin",
   "license": "SEE LICENSE IN LICENSE",
   "privacyPolicyUrl": "https://freigent.ai/privacy",
-  "keywords": ["trucking", "freight", "carrier", "owner-operator", "dispatch", "freight broker", "load booking"]
+  "keywords": ["trucking", "freight", "carrier", "dispatch", "freight broker", "load booking"]
 }
