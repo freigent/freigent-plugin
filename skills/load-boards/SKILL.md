@@ -7,7 +7,7 @@ description: Required before using Freigent load-board tools. Use for carrier bo
 
 For authorized carrier dispatchers. Reviewing saved activity does not need an open board tab. A new search needs the person's own Chrome extension and board login. A skill is not access. Use only advertised tools and actions. If a step is panel-only, point there and stop. If unavailable, say so; never search another way. If Freigent asks for sign-in, ask them to reconnect. For live board actions, if the extension is disconnected or on another account, relay the explanation and stop. Never ask for credentials.
 
-Use individual tools as listed. If only the grouped `board` tool is available, choose the corresponding `action` and put the same arguments inside `input` (an empty object for a status read without filters): `board_search_status` = `status`, `set_up_board` = `setup`, `open_board_search` = `search`, `close_board_search` = `close`, `set_board_plan` = `plan`. Setup status is still `setup` with `step: "status"`, not a search status. Don't invent actions for other tools.
+Use individual tools as listed. If only the grouped `board` tool is available, choose the corresponding `action` and put the same arguments inside `input` (an empty object for a status read without filters): `board_search_status` = `status`, `set_up_board` = `setup`, `open_board_search` = `search`, `close_board_search` = `close`, `set_board_plan` = `plan`. Setup status is still `setup` with `step: "status"`, not a search status. Where `read_board` is listed too, look things up there (`status`, `activity`, `setup_status`, and `plan` to read it) and use `board` only to change something. Don't invent actions for other tools.
 
 ## First, distinguish the request
 
@@ -18,7 +18,7 @@ Use individual tools as listed. If only the grouped `board` tool is available, c
 
 ## Review saved searches
 
-Use the advertised `board` action `activity` with `view` set to `mine` in its input, or `board_activity` on an older connection. Use one form only. Use the `team` view only for an explicit request from an authorized admin. It provides counts, not other dispatchers’ private posting details. Never call private card tools.
+Use the advertised `read_board` action `activity` (`board` on an older connection) with `view` set to `mine` in its input, or `board_activity` on an older connection. Use one form only. Use the `team` view only for an explicit request from an authorized admin. It provides counts, not other dispatchers’ private posting details. Never call private card tools.
 
 Lead with replies waiting on the dispatcher and any exceptions. State the window: up to ten searches started in the last 24 hours. Distinguish unique postings from recorded decisions across searches. Last-hour changes are not a count of grading attempts. Name the search audience, not an assumed driver match. Explain declined reasons and note incomplete data. Missing or unverified grades are unknown. A ranked sample is not the full result set. Recheck terms, limits and availability before deciding. A report does not authorize outreach.
 
